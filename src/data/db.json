@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "email": "user-testing@gmail.com",
+      "password": "$2a$10$Rzg38kg8PNoAIRDihHQwuO3b/5hShDMqzURukglkcOTULe1b0HYbC",
+      "firstName": "Jonh",
+      "lastName": "Smith",
+      "id": 1
+    }
+  ],
+  "boardss": [
+    {
+      "columns": [
+        {
+          "id": 1,
+          "name": "Todo",
+          "order": 1
+        },
+        {
+          "id": 2,
+          "name": "Do-ing",
+          "order": 2
+        },
+        {
+          "id": 3,
+          "name": "Done",
+          "order": 3
+        }
+      ],
+      "id": 1
+    }
+  ],
+  "tasks": [
+    {
+      "title": "qw",
+      "listId": 1,
+      "dueDate": null,
+      "orderId": 1,
+      "id": 1
+    }
+  ]
+}
